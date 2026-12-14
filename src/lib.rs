@@ -6,6 +6,11 @@ use std::sync::{Arc, Mutex, MutexGuard, PoisonError};
 use std::time::{SystemTime, UNIX_EPOCH};
 use thiserror::Error;
 
+mod agios_wire;
+mod agios_wire_json;
+pub mod interface;
+mod wire_impls;
+
 // --- Error Types ---
 
 #[derive(Debug, Error)]
